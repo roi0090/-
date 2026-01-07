@@ -1,0 +1,5 @@
+{
+  "name": "Image Batch Caption Tool",
+  "description": "A web-based tool to batch process images with text captions based on an Excel file, replacing the legacy Python/Tkinter desktop application.",
+  "requestFramePermissions": []
+}
